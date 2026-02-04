@@ -1,0 +1,4 @@
+models/*.pkl
+models/*.csv
+.venv/
+__pycache__/
